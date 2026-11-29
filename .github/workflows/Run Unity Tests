@@ -1,0 +1,10 @@
+- name: Run Unity Tests
+  uses: game-ci/unity-test-runner@v4
+  env:
+    UNITY_LICENSE: ${{ secrets.UNITY_LICENSE }}
+  with:
+    projectPath: .
+    unityVersion: 2022.3.45f1
+    testMode: EditMode
+    artifactsPath: artifacts
+    githubToken: ${{ secrets.GITHUB_TOKEN }}
